@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset
+data/
+*.parquet
+*.npz
+*.zip
+
+# Models
+models/
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# IDE
+.vscode/
